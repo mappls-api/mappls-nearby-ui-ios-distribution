@@ -1,6 +1,6 @@
 # Changes to the MapplsNearbyUI SDK for iOS
 
-## 1.0.3 - 07 Oct, 2026
+## 2.0.2 - 07 Oct, 2026
 
 ### Changed
 - Now distributed as a Swift Package via the Mappls iOS distribution repository.
