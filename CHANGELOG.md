@@ -1,5 +1,11 @@
 # Changes to the MapplsNearbyUI SDK for iOS
 
+## 2.0.3 - 10 Dec, 2026
+
+### Changed
+- Updated dependency `MapplsMap` to `7.0.1`.
+- Updated dependency `MapplsUIWidgets` to `2.0.3`.
+
 ## 2.0.2 - 07 Oct, 2026
 
 ### Changed

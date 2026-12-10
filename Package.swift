@@ -16,8 +16,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MapplsNearbyUI",
-            url: "https://mmi-api-team.s3.amazonaws.com/mappls-sdk-ios/mappls-nearby-ui/MapplsNearbyUI.xcframework-2.0.2.zip",
-            checksum: "964d653800bbceb2fb2c106908ae0504315ca28485eac030b66b6629ad78682f"
+            url: "https://mmi-api-team.s3.amazonaws.com/mappls-sdk-ios/mappls-nearby-ui/MapplsNearbyUI.xcframework-2.0.3.zip",
+            checksum: "7493599cf29533a868a01c86c467319b7c236bc7875d7ff99ee712ecd9e8aeae"
         )
     ]
 )
